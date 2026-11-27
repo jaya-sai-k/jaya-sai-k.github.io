@@ -1,0 +1,83 @@
+/* Purposeful motion, separate from layout. */
+nav a {transition:color var(--motion-fast)}
+nav a::after {transition:transform var(--motion-base) var(--ease-out)}
+.btn,.filter,.command-option {transition:background-color var(--motion-fast),border-color var(--motion-fast),transform var(--motion-base) var(--ease-out)}
+.btn span {display:inline-block;transition:transform var(--motion-base) var(--ease-out)}
+.skill,.project,.focus article,.lab-card {transition:transform var(--motion-base) var(--ease-out),border-color var(--motion-base),background-color var(--motion-base)}
+.node rect {transition:stroke var(--motion-fast),fill var(--motion-fast),stroke-width var(--motion-fast)}
+summary::after {transition:transform 200ms var(--ease-out)}
+summary:hover strong {color:var(--accent)}
+.flow-trace {stroke:var(--accent);opacity:0;stroke-width:1.7;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;pointer-events:none}
+.visual.motion-ready .flow-trace {animation:trace 900ms 250ms var(--ease-out) both}
+@keyframes trace {0%{opacity:0;stroke-dashoffset:1}18%{opacity:.75}75%{opacity:.65;stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:0}}
+.role-value span::after {animation:caret 1.1s steps(1) infinite}
+@keyframes caret {50%{opacity:0}}
+.role-terminal:has(.role-toggle[aria-pressed=true]) .role-value span::after {animation:none;opacity:.6}
+@media (hover:hover) and (pointer:fine) {
+  .btn:not(:disabled):hover {transform:translateY(-2px)}
+  .btn.primary:not(:disabled):hover {background:#d2e0ff}
+  .btn:hover span {transform:translate(2px,-2px)}
+  .skill:hover,.project:hover,.focus article:hover {transform:translateY(-2px);background:#162338;border-color:#52719e}
+}
+@media (prefers-reduced-motion:reduce) {
+  html {scroll-behavior:auto}
+  *,*::before,*::after {animation:none!important;transition:none!important}
+  .flow-trace,.role-value span::after {display:none}
+  .btn:hover,.btn:hover span,.skill:hover,.project:hover,.focus article:hover {transform:none!important}
+}
+
+
+
+/* =========================================
+   PREMIUM NEURAL BACKGROUND ANIMATION
+   ========================================= */
+
+@media (prefers-reduced-motion: no-preference) {
+
+    body::before {
+        animation: neural-drift 25s ease-in-out
+                   infinite alternate;
+    }
+
+}
+
+@keyframes neural-drift {
+
+    0% {
+        transform: scale(1.05)
+                   translate(0, 0);
+    }
+
+    25% {
+        transform: scale(1.08)
+                   translate(-1%, 0.5%);
+    }
+
+    50% {
+        transform: scale(1.12)
+                   translate(0, -1%);
+    }
+
+    75% {
+        transform: scale(1.08)
+                   translate(1%, 0.5%);
+    }
+
+    100% {
+        transform: scale(1.05)
+                   translate(0, 0);
+    }
+
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    body::before,
+    body::after {
+        animation: none !important;
+        transform: none;
+    }
+
+}
