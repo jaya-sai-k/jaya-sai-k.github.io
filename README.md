@@ -1,9 +1,9 @@
-# Engineering Intelligence Portfolio — V4 modular starter
+# Engineering Intelligence Portfolio
 
 Static portfolio for Jaya Sai Kotamsetti. No build step, npm dependencies or backend is required. The content remains in semantic HTML for search visibility and usability without JavaScript. All interactive code lives in independent deferred scripts.
 
 ## Deploy
-1. Extract the ZIP. In GitHub create a branch (e.g. `v4-development`) from your current main branch; keep main unchanged until ready.
+1. Extract the ZIP. In GitHub create a branch  from your current main branch; keep main unchanged until ready.
 2. Upload **all files and the assets directory**, preserving the directory structure. Replace the existing index.html, README.md and favicon.svg; keep .nojekyll at repository root. Do not upload the ZIP itself or put the extracted parent folder inside the repository.
 3. Test locally with `python -m http.server 8000` from the extracted directory, then open http://localhost:8000/.
 4. Merge the changes to main after review. Existing Settings → Pages → main / (root) remains unchanged. Check Actions and then https://jaya-sai-k.github.io/.
