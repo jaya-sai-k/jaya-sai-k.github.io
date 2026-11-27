@@ -1,61 +1,486 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Jaya Sai Kotamsetti — senior AI/ML, generative AI, agentic AI, data and Python engineering. Enterprise experience, technical case studies and contact." name="description"/><title>Jaya Sai Kotamsetti | Enterprise AI &amp; Software Engineering</title><link rel="icon" type="image/svg+xml" href="./favicon.svg"><style>
-:root{--bg:#101113;--panel:#17191b;--line:#303235;--fg:#f6f3ec;--muted:#a3a5a7;--accent:#d2ff75}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:94px}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}header{position:sticky;top:0;z-index:8;background:#101113f2;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.wrap{max-width:1340px;margin:auto;padding:0 64px}.top{height:77px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{font-size:24px;font-weight:900;letter-spacing:-2px}.brand span,.accent{color:var(--accent)}nav{display:flex;gap:27px;font-size:12px;color:var(--muted)}nav a:hover{color:var(--accent)}.status{font:11px monospace;color:var(--accent);display:flex;align-items:center;gap:8px}.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}.progress{height:2px;background:var(--accent);width:0;position:absolute;bottom:0;left:0}.hero{min-height:625px;display:grid;grid-template-columns:1.24fr 1fr;gap:56px;align-items:center;padding:72px 0 64px}.eyebrow,.section-label{font:11px/1.5 monospace;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}h1{font-size:clamp(48px,6.9vw,100px);line-height:.96;letter-spacing:-.073em;margin:22px 0 27px;font-weight:800}h1 span{display:block;color:var(--accent)}.role{font-size:19px;font-weight:600;margin-bottom:11px}.intro{color:var(--muted);max-width:490px;font-size:15px}.actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:17px;border:1px solid var(--line);padding:13px 18px;font:600 12px Arial;border-radius:4px}.btn.primary{background:var(--accent);color:#101113;border-color:var(--accent)}.btn:hover{border-color:var(--accent)}.visual{border:1px solid var(--line);background:radial-gradient(ellipse at 50% 42%,#262e1e 0%,#17191b 53%);border-radius:8px;overflow:hidden}.visual-head,.visual-foot{display:flex;align-items:center;justify-content:space-between;padding:14px 19px;font:10px monospace;color:var(--muted);letter-spacing:1px}.visual-head{border-bottom:1px solid var(--line)}.visual-foot{border-top:1px solid var(--line)}.visual svg{display:block;width:100%;height:auto}.node{cursor:pointer;outline:none}.node:hover rect,.node:focus rect,.node.active rect{stroke:var(--accent);stroke-width:2}.node text{pointer-events:none}.visual-info{padding:16px 20px;min-height:87px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.visual-info strong{color:var(--fg);display:block;font-size:13px}.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-bottom:39px}.stat{padding:21px 25px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat b{font-size:36px;line-height:1;letter-spacing:-2px}.stat small{display:block;color:var(--muted);font-size:11px;margin-top:10px}.marquee{overflow:hidden;border-block:1px solid var(--line);padding:14px 0;color:#a9aaa7;font:11px monospace;letter-spacing:1.5px;white-space:nowrap}.track{display:inline-block;animation:slide 36s linear infinite}.track span{padding:0 25px}.track i{color:var(--accent);font-style:normal}@keyframes slide{to{transform:translateX(-50%)}}section.content{padding:90px 0;border-bottom:1px solid var(--line)}.section-title{font-size:clamp(40px,5vw,72px);line-height:1.04;letter-spacing:-.06em;margin:15px 0 35px}.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:55px}.about-grid p{color:var(--muted);font-size:17px;margin-top:0}.focus{display:grid;gap:12px}.focus article,.skill,.project{background:var(--panel);border:1px solid var(--line);border-radius:7px;padding:22px}.focus article b{display:block}.focus article small{color:var(--muted)}.skill-grid,.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill h3,.project h3{margin:8px 0 12px;line-height:1.2}.tags{display:flex;gap:7px;flex-wrap:wrap}.tags span{font:11px monospace;color:#c8c9c5;padding:5px 8px;border:1px solid #3a3d3e;border-radius:4px}.index{font:11px monospace;color:var(--accent)}details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}summary{list-style:none;display:grid;grid-template-columns:1fr 1fr 28px;align-items:center;padding:24px 0;cursor:pointer;gap:18px}summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:25px;color:var(--accent)}details[open] summary:after{content:'−'}summary strong{font-size:22px;letter-spacing:-.5px}summary small{display:block;color:var(--muted);font-size:12px}.detailbody{padding:0 0 24px;max-width:800px;color:var(--muted)}.project{display:flex;flex-direction:column;min-height:260px}.project p{color:var(--muted);font-size:14px;flex:1}.project .tags{margin-top:15px}.project .link{display:inline-block;color:var(--accent);font-size:12px;margin-top:18px}.contact{text-align:center;padding:100px 0}.contact .section-title{max-width:850px;margin:20px auto 30px}.contact p{color:var(--muted)}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font:11px monospace}.foot{display:flex;justify-content:space-between}.menu{display:none;background:none;border:1px solid var(--line);padding:8px 12px}.mobile-only{display:none}@media(max-width:950px){.wrap{padding:0 30px}.hero{gap:25px;min-height:auto}.status{display:none}.skill-grid,.project-grid{grid-template-columns:repeat(2,1fr)}nav{gap:15px}}@media(max-width:670px){.wrap{padding:0 20px}.top{height:62px}.hero{grid-template-columns:1fr;padding:50px 0 30px;gap:32px}h1{font-size:clamp(48px,12vw,77px)}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.stat{padding:18px}.about-grid,.skill-grid,.project-grid{grid-template-columns:1fr;gap:12px}section.content{padding:55px 0}.menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:62px;background:var(--panel);padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}summary{grid-template-columns:1fr 24px}summary>div:nth-child(2){grid-column:1;grid-row:2}summary:after{grid-column:2;grid-row:1 / 3}.foot{gap:15px;flex-wrap:wrap}.contact{padding:65px 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track{animation:none}}
-
-/* Motion system: short, purposeful transitions; no perpetual animation. */
-:root{--ease-out:cubic-bezier(.22,1,.36,1);--motion-fast:180ms;--motion-base:340ms;--motion-reveal:650ms}
-.dot{box-shadow:0 0 6px #d2ff7540}
-nav a{position:relative;transition:color var(--motion-fast) ease;padding-block:6px}
-nav a::after{content:"";position:absolute;bottom:0;left:0;width:100%;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform var(--motion-base) var(--ease-out)}
-nav a[aria-current="location"]{color:var(--fg)}nav a[aria-current="location"]::after{transform:scaleX(1)}
-.btn{transition:background-color var(--motion-fast),border-color var(--motion-fast),transform var(--motion-base) var(--ease-out),box-shadow var(--motion-base)}
-.btn span{display:inline-block;transition:transform var(--motion-base) var(--ease-out)}
-.btn:active{transform:translateY(0)}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
-.skill,.project,.focus article{transition:transform var(--motion-base) var(--ease-out),border-color var(--motion-base),background-color var(--motion-base),box-shadow var(--motion-base)}
-@media(hover:hover) and (pointer:fine){.btn:hover{transform:translateY(-2px)}.btn.primary:hover{background:#e1ffa4;box-shadow:0 5px 20px #d2ff7510}.btn:hover span{transform:translate(2px,-2px)}.skill:hover,.project:hover,.focus article:hover{transform:translateY(-3px);border-color:#69735b;background:#1a1d1d;box-shadow:0 10px 26px #0002}}
-/* A static, wrapping technology rail replaces the continuous ticker. */
-.marquee{white-space:normal}.track{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 20px;animation:none;padding:0 20px;max-width:1340px;margin:auto}.track span{padding:0}.track i{margin-left:9px;opacity:.7}
-.progress{width:100%;transform:scaleX(0);transform-origin:left;will-change:transform}
-.node rect{transition:stroke var(--motion-fast),fill var(--motion-fast),stroke-width var(--motion-fast)}.node:focus-visible rect{stroke-width:3}
-.node.active rect{fill:#26371a}.flow-trace{stroke:var(--accent);opacity:0;stroke-width:1.7;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;pointer-events:none}
-.visual.motion-ready .flow-trace{animation:trace 1.5s .45s var(--ease-out) both}
-@keyframes trace{0%{opacity:0;stroke-dashoffset:1}18%{opacity:.75}75%{opacity:.65;stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:0}}
-.visual-info strong,.visual-info span{display:block}.visual-info{min-height:98px}
-summary{transition:color var(--motion-fast)}summary:hover strong{color:var(--accent)}summary:after{content:'+';display:grid;place-items:center;line-height:1;transition:transform var(--motion-base) var(--ease-out)}details[open] summary:after{content:'+';transform:rotate(45deg)}
-/* Web Animations API adds transient transforms only; content is never hidden if JS fails. */
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.flow-trace{display:none}.btn:hover,.skill:hover,.project:hover,.focus article:hover{transform:none}.btn:hover span{transform:none}}
-
-:root{--bg:#0b101a;--panel:#111a29;--line:#283346;--fg:#f1f4fa;--muted:#a8b5c9;--accent:#9dbdff}
-body{background:radial-gradient(ellipse at 88% 0%,#202040 0%,transparent 37rem),var(--bg);font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
-header{background:#0b101ae8}.wrap{max-width:1380px;padding-inline:64px}.top{height:76px}nav{font-size:13px;gap:24px}.brand{letter-spacing:-1px}.hero{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:48px;padding-top:84px;padding-bottom:60px;min-height:580px}
-h1{font-size:clamp(50px,6.3vw,93px);letter-spacing:-.065em;margin:24px 0;line-height:1.01}h1 span{color:#e1eaff} .hero .intro{font-size:16px;max-width:560px;line-height:1.75}
-.eyebrow,.section-label,.index{letter-spacing:1.7px;color:var(--accent)}.role-terminal{display:grid;grid-template-columns:auto minmax(0,1fr) 29px;align-items:center;gap:13px;border:1px solid #35435b;border-radius:9px;background:#101827;padding:12px 14px;min-height:76px;max-width:100%;margin-bottom:20px}
-.role-terminal .prompt{font:10px/1.45 monospace;letter-spacing:1.5px;color:#9cabc3;border-right:1px solid #43516a;padding-right:13px;white-space:nowrap}.role-value{font:600 15px/1.4 ui-monospace,Consolas,monospace;color:#e1eaff;overflow-wrap:anywhere;min-height:2.8em;display:flex;align-items:center}.role-value span{display:inline}.role-value span::after{content:'▏';color:#b0c7ff;animation:caret 1.1s steps(1) infinite}@keyframes caret{50%{opacity:0}}.role-toggle{border:1px solid #3a4960;background:transparent;border-radius:5px;width:29px;height:29px;font-size:12px;color:var(--muted);padding:0}
-.btn{border-radius:8px;font-size:13px;padding:13px 19px}.btn.primary{background:#a6c0ff;color:#0b1427;border-color:#a6c0ff}.btn.primary:hover{background:#d2e0ff;box-shadow:0 6px 22px #9dbdff20}.visual{background:radial-gradient(ellipse at 50% 42%,#1f2e48 0%,#111a29 65%);border-radius:14px;box-shadow:0 22px 60px #0003}.visual-head,.visual-foot{font-size:11px}.visual-info{font-size:13px}.node.active rect{fill:#223b60}.dot{box-shadow:none}.stats{border-radius:12px;background:#111a29a0}.stat{padding:24px 26px}.stat b{font-size:34px}.stat small{font-size:11px;letter-spacing:.6px}.marquee{background:#0f1725}.track{gap:12px 22px}.track i{color:#a6c0ff}.section-title{font-size:clamp(37px,4.8vw,64px);letter-spacing:-.045em;margin-bottom:27px}.section-kicker{max-width:780px;color:var(--muted);font-size:16px;margin:0 0 26px}.skill,.project,.focus article{border-radius:12px;background:linear-gradient(140deg,#141e2d,#101827);padding:25px}.skill h3,.project h3{font-size:20px}.skill p{color:var(--muted);font-size:13px;margin:0 0 17px}.tags span{background:#182338;color:#c4d1e8;border-color:#31415a;font:11px/1.5 system-ui,sans-serif;padding:4px 9px;border-radius:5px}.skill-grid,.project-grid{gap:18px}.project{min-height:280px}.project p{flex:0}.project .tags{margin-top:auto}.project .domain{font:11px monospace;letter-spacing:.5px;color:#b9c6d9;margin:8px 0 0}.project .case-detail{font-size:13px;color:var(--muted);padding-top:12px;border-top:1px solid var(--line);margin-top:12px;margin-bottom:16px}.project .case-detail strong{color:var(--fg)}.project-controls{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}.filter{border:1px solid #34435b;background:#101827;padding:8px 14px;border-radius:7px;font-size:12px;color:var(--muted)}.filter[aria-pressed=true]{border-color:#9dbdff;color:#e1eaff;background:#213253}.project[hidden]{display:none}
-#career{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#101827}#career details{padding:0 25px}#career details:first-child{border-top:0}#career details:last-child{border-bottom:0}summary{grid-template-columns:1.2fr .8fr 28px}summary strong{font-size:21px}summary small{font-size:13px;margin-top:4px}.detailbody{max-width:100%;padding-bottom:26px}.detailbody ul{padding-left:20px;margin:12px 0 20px}.detailbody li{margin:7px 0}.detailbody li::marker{color:var(--accent)}
-.contact{text-align:left;display:grid;grid-template-columns:1.1fr 1fr;gap:45px;align-items:center}.contact .section-title{margin:15px 0 20px}.contact-panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}.contact-panel a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:15px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere;font-size:14px}.contact-panel a:last-child{border:0}.contact-panel a:hover{color:var(--accent)}.contact-panel small{display:block;color:var(--muted);font:11px monospace;letter-spacing:1px}.contact-panel .email-address{font-size:13px}
-@media(hover:hover) and (pointer:fine){.skill:hover,.project:hover,.focus article:hover{background:#162338;border-color:#52719e;box-shadow:0 12px 30px #0003}}
-@media(max-width:1050px){.wrap{padding-inline:32px}.hero{gap:30px;min-height:auto}.role-terminal{gap:9px;padding:10px}.role-terminal .prompt{font-size:9px;padding-right:9px}.role-value{font-size:13px}.contact{gap:30px}}
-@media(max-width:760px){.wrap{padding-inline:20px}.hero{grid-template-columns:1fr;gap:30px;padding:52px 0 30px}.hero h1{font-size:clamp(48px,10.8vw,72px)}.contact{grid-template-columns:1fr;gap:15px}.role-terminal{max-width:550px}.role-value{font-size:14px}#career details{padding-inline:17px}.stat{padding:18px}.top{height:62px}.section-title{font-size:40px}}
-@media(max-width:380px){.role-terminal{grid-template-columns:minmax(0,1fr) 29px;gap:6px}.role-terminal .prompt{grid-column:1 / -1;border-right:0}.role-value{font-size:13px}.wrap{padding-inline:15px}.hero h1{font-size:46px}}
-@media(prefers-reduced-motion:reduce){.role-value span::after{display:none}}
-.role-terminal:has(.role-toggle[aria-pressed="true"]) .role-value span::after{animation:none;opacity:.6}.role-list summary{grid-template-columns:1fr 28px}.role-list summary:after{grid-column:2;grid-row:1}.role-value{min-height:3.1em}.role-toggle[hidden]{display:none}.role-terminal:has(.role-toggle[hidden]){grid-template-columns:auto minmax(0,1fr)}
-/* Contact form: matches the existing premium design. */
-.contact{align-items:start}.direct-contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.contact-address{overflow-wrap:anywhere;font-size:14px;margin-top:16px}.message-panel{min-width:0}.message-panel h3{font-size:23px;margin:12px 0 6px}.message-panel .message-intro{font-size:14px;margin:0 0 20px}.message-panel form{display:grid;gap:14px}.message-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.message-panel label{display:block;min-width:0;font-size:12px;font-weight:600;line-height:1.5}.message-panel label span{color:var(--accent)}.message-panel input,.message-panel textarea{display:block;width:100%;min-width:0;box-sizing:border-box;margin-top:6px;background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:12px;color:inherit;font:inherit;font-size:14px;line-height:1.5}.message-panel input::placeholder,.message-panel textarea::placeholder{color:var(--muted);opacity:.85}.message-panel input:focus,.message-panel textarea:focus{outline:2px solid var(--accent);outline-offset:2px}.message-panel textarea{resize:vertical;min-height:116px}.message-panel .form-note,.message-panel .form-status{font-size:12px;line-height:1.6;margin:0}.message-panel .send-button{width:100%;justify-content:center;cursor:pointer;font-size:14px;min-height:44px}.send-button:disabled{cursor:not-allowed;opacity:.55}.form-status[data-state="success"]{color:#8ee3b3}.form-status[data-state="error"]{color:#ffb4ab}.form-status:empty{display:none}@media(max-width:540px){.message-grid{grid-template-columns:1fr}.message-panel{padding:18px}}
-</style></head><body><header><div class="wrap top"><a class="brand" href="#home">JSK<span>.</span></a><nav aria-label="Main navigation" id="nav"><a href="#home">01 Home</a><a href="#about">02 About</a><a href="#skills">03 Expertise</a><a href="#experience">04 Experience</a><a href="#projects">05 Projects</a><a href="#contact">06 Contact</a></nav><div class="status"><i class="dot"></i> OPEN TO OPPORTUNITIES</div><button aria-controls="nav" aria-expanded="false" class="menu">Menu</button></div><div class="progress" id="progress"></div></header><main id="home"><div class="wrap"><div class="hero"><div><div class="eyebrow">PORTFOLIO / ENTERPRISE AI &amp; SOFTWARE ENGINEERING</div><h1>Jaya Sai<span>Kotamsetti</span></h1><div class="role-terminal"><span class="prompt">&gt; WHO AM I</span><div class="role-value"><span id="role-text">Senior AI / Agentic AI Engineer</span></div><button aria-label="Pause rotating job titles" aria-pressed="false" class="role-toggle" title="Pause rotating titles" type="button">Ⅱ</button></div><p class="intro">I design and deliver production AI systems, from agentic workflows and grounded LLM applications to predictive models, distributed data platforms and secure Python services.</p><div class="actions"><a class="btn primary" href="#projects">Explore case studies <span>↗</span></a><a class="btn" href="#experience">Experience <span>↓</span></a><a class="btn" href="https://www.linkedin.com/in/jaykotamsetti/" rel="noopener noreferrer" target="_blank">LinkedIn <span>↗</span></a></div></div><div class="visual"><div class="visual-head"><span>FIG 01 / REFERENCE ARCHITECTURE</span><span class="accent">EXPLORE</span></div><svg aria-label="Interactive reference architecture for agentic AI" role="img" viewBox="0 0 460 324"><defs><pattern height="20" id="grid" patternunits="userSpaceOnUse" width="20"><circle cx="1" cy="1" fill="#60779c" opacity=".5" r=".7"></circle></pattern></defs><rect fill="url(#grid)" height="324" width="460"></rect><g fill="none" stroke="#60779c" stroke-width="1.5"><path d="M230 69V104M230 156V180H88V205M230 180V205M230 180H372V205M88 253V269H372V253M230 253V285" stroke-dasharray="5 4"></path></g><path class="flow-trace" d="M230 69V104 M230 156V180 H88 V205 M230 180 V205 M230 180 H372 V205" fill="none" pathLength="1"></path><g aria-label="API gateway" class="node" data-desc="FastAPI request handling, structured validation and role-based access control." data-title="API &amp; identity" role="button" tabindex="0"><rect fill="#18263d" height="47" rx="5" stroke="#60779c" width="168" x="146" y="22"></rect><text fill="#f6f3ec" font-size="12" font-weight="bold" text-anchor="middle" x="230" y="42">API + IDENTITY</text><text fill="#a8b5c9" font-size="10" text-anchor="middle" x="230" y="57">FastAPI / RBAC</text></g><g aria-label="Agent orchestration" class="node active" data-desc="Stateful LangGraph workflows with conditional routing, checkpoints and controlled retries." data-title="Agent orchestration" role="button" tabindex="0"><rect fill="#18263d" height="52" rx="5" stroke="#9dbdff" width="182" x="139" y="104"></rect><text fill="#9dbdff" font-size="13" font-weight="bold" text-anchor="middle" x="230" y="126">AGENT ORCHESTRATOR</text><text fill="#c0cbb3" font-size="10" text-anchor="middle" x="230" y="142">LangGraph / State / HITL</text></g><g aria-label="RAG retrieval" class="node" data-desc="Hybrid search, metadata filtering, reranking and source citations." data-title="Grounded retrieval" role="button" tabindex="0"><rect fill="#20241e" height="48" rx="5" stroke="#60779c" width="124" x="26" y="205"></rect><text fill="#f6f3ec" font-size="12" font-weight="bold" text-anchor="middle" x="88" y="225">RAG</text><text fill="#a8b5c9" font-size="10" text-anchor="middle" x="88" y="240">Hybrid retrieval</text></g><g aria-label="MCP tools" class="node" data-desc="Typed tool contracts, discovery, authorization and auditable tool execution." data-title="MCP tool layer" role="button" tabindex="0"><rect fill="#20241e" height="48" rx="5" stroke="#60779c" width="124" x="168" y="205"></rect><text fill="#f6f3ec" font-size="12" font-weight="bold" text-anchor="middle" x="230" y="225">MCP</text><text fill="#a8b5c9" font-size="10" text-anchor="middle" x="230" y="240">Tool execution</text></g><g aria-label="Model gateway" class="node" data-desc="Provider routing, fallback behavior, token tracking and latency monitoring." data-title="Model gateway" role="button" tabindex="0"><rect fill="#20241e" height="48" rx="5" stroke="#60779c" width="124" x="310" y="205"></rect><text fill="#f6f3ec" font-size="12" font-weight="bold" text-anchor="middle" x="372" y="225">LLM</text><text fill="#a8b5c9" font-size="10" text-anchor="middle" x="372" y="240">Model gateway</text></g><g aria-label="Output validation" class="node" data-desc="Structured responses, output validation, human approvals and auditability." data-title="Controlled output" role="button" tabindex="0"><rect fill="#252e1c" height="29" rx="4" stroke="#60779c" width="230" x="115" y="285"></rect><text fill="#9dbdff" font-size="10" text-anchor="middle" x="230" y="303">VALIDATION · EVALUATION · AUDIT</text></g></svg><div aria-live="polite" class="visual-info"><strong id="node-title">Agent orchestration</strong><span id="node-desc">Stateful LangGraph workflows with conditional routing, checkpoints and controlled retries.</span></div><div class="visual-foot"><span>REFERENCE ARCHITECTURE</span><span>SELECT A NODE ↗</span></div></div></div><div class="stats"><div class="stat"><b>11<span class="accent">+</span></b><small>YEARS IN TECHNOLOGY</small></div><div class="stat"><b>5</b><small>CLIENT ENGAGEMENTS</small></div><div class="stat"><b>4</b><small>BUSINESS DOMAINS</small></div><div class="stat"><b>3</b><small>CLOUD ECOSYSTEMS</small></div></div></div><div aria-label="Selected technologies" class="marquee"><div class="track"><span>LANGGRAPH <i>✳</i></span><span>MODEL CONTEXT PROTOCOL <i>✳</i></span><span>VERTEX AI <i>✳</i></span><span>FASTAPI <i>✳</i></span><span>RAG <i>✳</i></span><span>LLM EVALUATION <i>✳</i></span></div></div><div class="wrap"><section class="content" id="about"><div class="section-label">02 / About</div><h2 class="section-title">Engineering across<br/><span class="accent">the AI lifecycle.</span></h2><div class="about-grid"><div><p>I am a senior AI and software engineering professional with over 11 years of experience across healthcare, financial services, public-sector systems and industrial analytics.</p><p>My career progressed from Python application development and data analytics to predictive modeling, cloud data engineering, and enterprise generative and agentic AI. I work across the lifecycle: business discovery, data preparation, model development, orchestration, API integration, evaluation, deployment and production support.</p><p>I combine hands-on engineering with cross-functional delivery, emphasizing maintainability, grounded responses, explainability, security and measurable service reliability.</p></div><div class="focus"><article><b>01 — Applied &amp; agentic AI</b><small>LLM applications, multi-agent systems, MCP integrations and enterprise workflow automation.</small></article><article><b>02 — Machine learning &amp; data science</b><small>Risk modeling, fraud detection, feature engineering, model validation and explainability.</small></article><article><b>03 — Software, data &amp; cloud platforms</b><small>Python APIs, distributed pipelines, cloud-native deployment, MLOps and observability.</small></article><article><b>04 — Forward-deployed engineering</b><small>Stakeholder discovery, prototypes, iterative evaluation, integration and operational handoffs.</small></article></div></div><details class="role-list" style="margin-top:24px"><summary><div><strong>Professional role focus</strong><small>View all rotating titles</small></div></summary><div class="detailbody"><div class="tags"><span>Senior AI / Agentic AI Engineer</span><span>Senior AI/ML Engineer</span><span>Senior Generative AI Engineer</span><span>Senior Forward Deployed AI Engineer</span><span>Senior Data Scientist</span><span>Senior AI Data Engineer</span><span>Senior Data Engineer</span><span>Senior ML / MLOps Engineer</span><span>Senior Full Stack Python AI Engineer</span><span>Senior Agentic AI Platform Engineer</span><span>Senior Applied AI Engineer</span><span>Senior AI Developer</span><span>Conversational AI / Agent Builder</span><span>Python Developer</span><span>Data Analytics Engineer</span><span>Responsible AI &amp; Governance</span><span>AI Agent Security</span></div></div></details></section><section class="content" id="skills"><div class="section-label">03 / Expertise</div><h2 class="section-title">Technical capabilities.</h2><p class="section-kicker">A cross-disciplinary engineering stack spanning intelligent applications, data systems and production infrastructure.</p><div class="skill-grid" id="skill-grid"><article class="skill"><span class="index">01 / CAPABILITY</span><h3>Agentic AI &amp; orchestration</h3><p>Stateful agents, planning, tool execution, approval and workflow coordination.</p><div class="tags"><span>LangGraph</span><span>LangChain</span><span>MCP</span><span>Google ADK</span><span>CrewAI</span><span>AutoGen</span><span>LlamaIndex</span><span>Human-in-the-loop</span></div></article><article class="skill"><span class="index">02 / CAPABILITY</span><h3>Generative AI &amp; LLM platforms</h3><p>Model integration, prompt engineering, assistant development and structured generation.</p><div class="tags"><span>Vertex AI</span><span>Azure OpenAI</span><span>AWS Bedrock</span><span>Microsoft Copilot Studio</span><span>Claude Code</span><span>Prompt engineering</span></div></article><article class="skill"><span class="index">03 / CAPABILITY</span><h3>Retrieval &amp; knowledge systems</h3><p>Grounded generation through document preparation, retrieval and relevance optimization.</p><div class="tags"><span>RAG</span><span>Embeddings</span><span>Hybrid search</span><span>Semantic search</span><span>Metadata filtering</span><span>Reranking</span><span>Vector search</span><span>Graph embeddings</span><span>pgvector</span><span>Milvus</span></div></article><article class="skill"><span class="index">04 / CAPABILITY</span><h3>Machine learning &amp; data science</h3><p>Predictive modeling, exploratory analysis, feature engineering and explainability.</p><div class="tags"><span>XGBoost</span><span>LightGBM</span><span>Random Forest</span><span>Logistic Regression</span><span>scikit-learn</span><span>TensorFlow</span><span>PyTorch</span><span>SHAP</span></div></article><article class="skill"><span class="index">05 / CAPABILITY</span><h3>NLP &amp; document intelligence</h3><p>Classification, information extraction and structured knowledge preparation.</p><div class="tags"><span>spaCy</span><span>Transformers</span><span>Text classification</span><span>Document processing</span><span>Metadata extraction</span></div></article><article class="skill"><span class="index">06 / CAPABILITY</span><h3>Python &amp; full-stack engineering</h3><p>API development, backend services and user-facing application integration.</p><div class="tags"><span>Python</span><span>SQL</span><span>FastAPI</span><span>Flask</span><span>REST APIs</span><span>Microservices</span><span>React</span><span>TypeScript</span><span>PyTest</span><span>Pydantic</span></div></article><article class="skill"><span class="index">07 / CAPABILITY</span><h3>Data engineering &amp; analytics</h3><p>Distributed data processing, quality checks, transformations and business reporting.</p><div class="tags"><span>PySpark</span><span>Apache Spark</span><span>Pandas</span><span>NumPy</span><span>Databricks</span><span>BigQuery</span><span>Snowflake</span><span>ETL</span><span>Power BI</span></div></article><article class="skill"><span class="index">08 / CAPABILITY</span><h3>Cloud platforms</h3><p>Cloud services for AI applications, data processing, model delivery and operations.</p><div class="tags"><span>Google Cloud</span><span>AWS</span><span>Microsoft Azure</span><span>Vertex AI</span><span>SageMaker</span><span>Azure ML</span><span>Cloud Storage</span><span>Amazon S3</span><span>Azure Data Factory</span></div></article><article class="skill"><span class="index">09 / CAPABILITY</span><h3>MLOps, LLMOps &amp; DevOps</h3><p>Repeatable deployment, experiment management and AI quality evaluation.</p><div class="tags"><span>MLflow</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>GitHub Actions</span><span>Azure DevOps</span><span>DeepEval</span><span>RAGAS</span><span>LangSmith</span></div></article><article class="skill"><span class="index">10 / CAPABILITY</span><h3>Security, governance &amp; observability</h3><p>Controlled AI execution, identity management, monitoring and traceability.</p><div class="tags"><span>RBAC</span><span>JWT</span><span>Entra ID</span><span>AI guardrails</span><span>PHI/PII protection</span><span>OpenTelemetry</span><span>Dynatrace</span><span>SLO/SLI</span><span>Audit logging</span></div></article><article class="skill"><span class="index">11 / CAPABILITY</span><h3>Data storage &amp; integration</h3><p>Structured data access, event-driven integration and enterprise interoperability.</p><div class="tags"><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Redis</span><span>Kafka</span><span>GraphQL</span><span>FHIR</span><span>HL7</span><span>X12 EDI</span></div></article><article class="skill"><span class="index">12 / CAPABILITY</span><h3>Forward-deployed delivery</h3><p>Translate business needs into validated, supportable applications.</p><div class="tags"><span>Technical discovery</span><span>Prototyping</span><span>Stakeholder collaboration</span><span>Evaluation</span><span>Production transition</span><span>Documentation</span></div></article></div></section><section class="content" id="experience"><div class="section-label">04 / Experience</div><h2 class="section-title">Experience in practice.</h2><div id="career"><details open=""><summary><div><strong>UHG – Optum</strong><small>Agentic AI Engineer</small></div><div><small>Oct 2024 – Present</small><small>Healthcare · Enterprise AI engineering</small></div></summary><div class="detailbody"><ul><li>Designed LLM-powered workflows supporting claims adjudication, eligibility, prior authorization and clinical knowledge retrieval.</li><li>Implemented multi-agent orchestration, conditional routing, tool integration, state management, response validation and human review.</li><li>Built retrieval pipelines with document ingestion, chunking, embeddings, hybrid search, metadata filters and reranking.</li><li>Integrated agents with enterprise APIs and healthcare systems through Python, FastAPI and MCP; applied access control, audit and PHI/PII safeguards.</li><li>Established evaluation, monitoring and deployment practices covering groundedness, retrieval relevance, latency, reliability and controlled releases.</li></ul><div class="tags"><span>Python</span><span>LangGraph</span><span>LangChain</span><span>MCP</span><span>RAG</span><span>FastAPI</span><span>Docker</span><span>Kubernetes</span><span>OpenTelemetry</span></div></div></details><details><summary><div><strong>BHG Financial</strong><small>Applied AI/ML Engineer</small></div><div><small>Jul 2022 – Sep 2024</small><small>Financial services · Predictive modeling</small></div></summary><div class="detailbody"><ul><li>Prepared borrower, loan, transaction and behavioral datasets through SQL, Python and distributed processing.</li><li>Developed credit-risk, fraud and anomaly detection models with supervised and unsupervised techniques.</li><li>Performed feature engineering, cross-validation, hyperparameter tuning and threshold analysis; evaluated ROC-AUC, PR-AUC, precision, recall and F1.</li><li>Applied SHAP and feature importance to interpret model decisions; supported model deployment, monitoring and lifecycle management.</li></ul><div class="tags"><span>Python</span><span>SQL</span><span>PySpark</span><span>XGBoost</span><span>LightGBM</span><span>scikit-learn</span><span>SHAP</span><span>MLflow</span></div></div></details><details><summary><div><strong>LA County</strong><small>Senior Python Software Engineer</small></div><div><small>Apr 2019 – Jun 2022</small><small>Public sector · Software and data platforms</small></div></summary><div class="detailbody"><ul><li>Developed Python backend applications and REST APIs supporting internal departmental workflows.</li><li>Built ingestion and transformation pipelines using Python, SQL and PySpark to consolidate data from databases, files and services.</li><li>Implemented data validation, business rules, scheduled processing, automated tests and repeatable deployments.</li></ul><div class="tags"><span>Python</span><span>Flask</span><span>FastAPI</span><span>REST</span><span>SQL</span><span>PySpark</span><span>PyTest</span><span>CI/CD</span></div></div></details><details><summary><div><strong>AVEVA</strong><small>Data Analytics Engineer</small></div><div><small>Sep 2017 – Feb 2019</small><small>Industrial analytics · Data transformation</small></div></summary><div class="detailbody"><ul><li>Developed ETL and distributed processing workflows to cleanse, join and aggregate operational datasets.</li><li>Applied data quality checks, statistical analysis and exploratory analytics to identify industrial trends and anomalies.</li><li>Built reporting datasets and Power BI dashboards to monitor performance and operational KPIs.</li></ul><div class="tags"><span>Python</span><span>SQL</span><span>PySpark</span><span>Apache Spark</span><span>Pandas</span><span>NumPy</span><span>Power BI</span></div></div></details><details><summary><div><strong>Medall Diagnostics</strong><small>Python Application Engineer</small></div><div><small>Jun 2015 – Jul 2017</small><small>Healthcare · Application development</small></div></summary><div class="detailbody"><ul><li>Developed Python and Flask application components supporting patient, diagnostic and laboratory workflows.</li><li>Integrated internal systems through REST APIs and SQL database operations; implemented data preparation and validation routines.</li><li>Supported unit testing, debugging, logging, defect resolution and application releases.</li></ul><div class="tags"><span>Python</span><span>Flask</span><span>REST APIs</span><span>SQL</span><span>MySQL</span><span>Pandas</span><span>Unit testing</span></div></div></details></div></section><section class="content" id="projects"><div class="section-label">05 / Selected work</div><h2 class="section-title">Engineering case studies.</h2><p style="color:var(--muted)">Selected professional use cases across AI, machine learning, data and software engineering. These are summaries of enterprise work, not publicly released client code.</p><div aria-label="Filter case studies" class="project-controls"><button aria-pressed="true" class="filter" data-filter="All" type="button">All</button><button aria-pressed="false" class="filter" data-filter="AI" type="button">Agentic &amp; GenAI</button><button aria-pressed="false" class="filter" data-filter="ML" type="button">ML &amp; data science</button><button aria-pressed="false" class="filter" data-filter="Data" type="button">Data &amp; software</button><button aria-pressed="false" class="filter" data-filter="Platform" type="button">Platform &amp; delivery</button></div><div class="project-grid" id="project-grid"><article class="project" data-category="AI"><span class="index">CASE STUDY / 01</span><h3>Healthcare agent orchestration</h3><div class="domain">Healthcare · Optum</div><p>Build AI-assisted claims, eligibility and authorization workflows that coordinate retrieval, business tools and validation.</p><div class="case-detail"><strong>Engineering approach</strong><br/>Stateful routing, tool invocation and controlled human review.</div><div class="tags"><span>LangGraph</span><span>LangChain</span><span>MCP</span><span>FastAPI</span></div></article><article class="project" data-category="AI"><span class="index">CASE STUDY / 02</span><h3>Enterprise RAG &amp; knowledge retrieval</h3><div class="domain">Healthcare · Optum</div><p>Ground policy and clinical knowledge responses in approved enterprise documents.</p><div class="case-detail"><strong>Engineering approach</strong><br/>Chunking, embeddings, hybrid retrieval, metadata filters and reranking.</div><div class="tags"><span>RAG</span><span>Embeddings</span><span>Semantic search</span><span>Hybrid search</span></div></article><article class="project" data-category="Platform"><span class="index">CASE STUDY / 03</span><h3>LLM evaluation &amp; responsible AI</h3><div class="domain">Healthcare · Optum</div><p>Validate agent and retrieval behavior before and after deployment in a regulated environment.</p><div class="case-detail"><strong>Engineering approach</strong><br/>Groundedness, relevance, response quality, latency, guardrails and auditability.</div><div class="tags"><span>LLM evaluation</span><span>OpenTelemetry</span><span>AI guardrails</span></div></article><article class="project" data-category="AI"><span class="index">CASE STUDY / 04</span><h3>Enterprise AI application integration</h3><div class="domain">Healthcare · Optum</div><p>Expose AI workflows through Python APIs and integrate with existing enterprise systems.</p><div class="case-detail"><strong>Engineering approach</strong><br/>Reusable microservices, tool contracts, access control and structured validation.</div><div class="tags"><span>Python</span><span>FastAPI</span><span>REST</span><span>MCP</span></div></article><article class="project" data-category="ML"><span class="index">CASE STUDY / 05</span><h3>Credit risk &amp; lending models</h3><div class="domain">Financial services · BHG Financial</div><p>Develop predictive models from borrower and financial data for risk assessment and decision support.</p><div class="case-detail"><strong>Engineering approach</strong><br/>Feature engineering, cross-validation, threshold analysis and SHAP explainability.</div><div class="tags"><span>XGBoost</span><span>LightGBM</span><span>scikit-learn</span><span>SHAP</span></div></article><article class="project" data-category="ML"><span class="index">CASE STUDY / 06</span><h3>Fraud &amp; anomaly detection</h3><div class="domain">Financial services · BHG Financial</div><p>Identify unusual loan application and transaction patterns for financial risk workflows.</p><div class="case-detail"><strong>Engineering approach</strong><br/>Supervised and unsupervised modeling with precision/recall and false-positive analysis.</div><div class="tags"><span>Python</span><span>scikit-learn</span><span>Feature engineering</span></div></article><article class="project" data-category="Platform"><span class="index">CASE STUDY / 07</span><h3>Model lifecycle &amp; deployment</h3><div class="domain">Financial services · BHG Financial</div><p>Support reliable model training, evaluation, deployment and ongoing monitoring.</p><div class="case-detail"><strong>Engineering approach</strong><br/>Experiment tracking, model versioning, containerized services and CI/CD.</div><div class="tags"><span>MLflow</span><span>Docker</span><span>Kubernetes</span><span>Model evaluation</span></div></article><article class="project" data-category="Data"><span class="index">CASE STUDY / 08</span><h3>Public-sector data &amp; APIs</h3><div class="domain">Public sector · LA County</div><p>Connect departmental applications and automate preparation of operational datasets.</p><div class="case-detail"><strong>Engineering approach</strong><br/>Reusable REST interfaces, SQL transformations, PySpark pipelines and data quality controls.</div><div class="tags"><span>Python</span><span>SQL</span><span>PySpark</span><span>REST APIs</span></div></article><article class="project" data-category="Data"><span class="index">CASE STUDY / 09</span><h3>Industrial analytics &amp; reporting</h3><div class="domain">Industrial · AVEVA</div><p>Prepare engineering and operational data for trend analysis and reporting.</p><div class="case-detail"><strong>Engineering approach</strong><br/>Distributed transformations, validation, statistical analysis and KPI dashboards.</div><div class="tags"><span>Spark</span><span>SQL</span><span>Power BI</span><span>Pandas</span></div></article><article class="project" data-category="Data"><span class="index">CASE STUDY / 10</span><h3>Diagnostic application services</h3><div class="domain">Healthcare · Medall Diagnostics</div><p>Support healthcare application workflows and structured exchange of laboratory and diagnostic records.</p><div class="case-detail"><strong>Engineering approach</strong><br/>Flask services, database integration, input validation and unit testing.</div><div class="tags"><span>Python</span><span>Flask</span><span>MySQL</span><span>REST</span></div></article><article class="project" data-category="Platform"><span class="index">CASE STUDY / 11</span><h3>AI prototype to production</h3><div class="domain">Healthcare · Optum</div><p>Translate stakeholder requirements into validated AI prototypes and production-ready integrations.</p><div class="case-detail"><strong>Engineering approach</strong><br/>Technical discovery, iterative testing, deployment controls, documentation and operational handoff.</div><div class="tags"><span>Forward-deployed engineering</span><span>Python</span><span>Evaluation</span><span>CI/CD</span></div></article></div></section><section class="contact" id="contact">
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Jaya Sai Kotamsetti — senior AI/ML, generative AI, agentic AI, data and Python engineering. Enterprise experience, technical case studies and contact." name="description"/>
+<title>Jaya Sai Kotamsetti | Enterprise AI &amp; Software Engineering</title>
+<link rel="canonical" href="https://jaya-sai-k.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jaya Sai Kotamsetti | Enterprise AI Engineering">
+<meta property="og:description" content="Agentic AI, RAG, machine learning and production software engineering.">
+<meta property="og:url" content="https://jaya-sai-k.github.io/">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body><a class="skip-link" href="#home">Skip to main content</a>
+<header>
+<div class="wrap top"><a class="brand" href="#home">JSK<span>.</span></a>
+<nav aria-label="Main navigation" id="nav"><a href="#home">Home</a><a href="#about"> About</a><a href="#skills">Expertise</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+</nav>
+<!-- <div class="status"><i class="dot"></i> OPEN TO OPPORTUNITIES</div> -->
+<button class="command-trigger" type="button" aria-label="Open command palette">⌘ / Ctrl K</button><button aria-controls="nav" aria-expanded="false" class="menu">Menu</button>
+</div>
+<div class="progress" id="progress">
+</div>
+</header>
+<main id="home" tabindex="-1">
+<div class="wrap">
+<div class="hero">
 <div>
-<div class="section-label">06 / Contact</div>
-<h2 class="section-title">Let’s discuss<br><span class="accent">what’s next.</span></h2>
+<!-- <div class="eyebrow">PORTFOLIO / ENTERPRISE AI &amp; SOFTWARE ENGINEERING</div> -->
+<h1>Jaya Sai<span>Kotamsetti</span>
+</h1>
+<p class="primary-role">Senior AI &amp; Agentic AI Engineer</p>
+<div class="role-terminal"><span class="prompt">&gt; WHO AM I</span>
+<div class="role-value"><span id="role-text">Senior AI / Agentic AI Engineer</span>
+</div><button aria-label="Pause rotating job titles" aria-pressed="false" class="role-toggle" title="Pause rotating titles" type="button">Ⅱ</button>
+</div>
+<p class="intro">I design and deliver production AI systems, from agentic workflows and grounded LLM applications to predictive models, distributed data platforms and secure Python services.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore case studies <span>↗</span></a><a class="btn" href="#experience">Experience <span>↓</span></a><a class="btn" href="https://www.linkedin.com/in/jaykotamsetti/" rel="noopener noreferrer" target="_blank">LinkedIn <span>↗</span></a><a class="btn" href="https://github.com/jaya-sai-k" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+</div>
+</div>
+<div class="visual">
+<div class="visual-head"><span>AI EXECUTION ENGINE</span><span class="accent">SIMULATION</span>
+</div>
+<div class="arch-controls">
+    <label for="arch-scenario">
+        Execution scenario
+    </label>
+
+    <select id="arch-scenario">
+        <option value="success">
+            Successful execution
+        </option>
+
+        <option value="approval">
+            Human-in-the-loop approval
+        </option>
+
+        <option value="retry">
+            Tool timeout and retry
+        </option>
+
+        <option value="denied">
+            Authorization denied
+        </option>
+    </select>
+</div>
+<svg aria-label="Interactive reference architecture for agentic AI" role="group" viewBox="0 0 460 324"><defs><pattern height="20" id="grid" patternunits="userSpaceOnUse" width="20"><circle cx="1" cy="1" fill="#60779c" opacity=".5" r=".7"></circle></pattern></defs><rect fill="url(#grid)" height="324" width="460"></rect><g fill="none" stroke="#60779c" stroke-width="1.5"><path d="M230 69V104M230 156V180H88V205M230 180V205M230 180H372V205M88 253V269H372V253M230 253V285" stroke-dasharray="5 4"></path></g><path class="flow-trace" d="M230 69V104 M230 156V180 H88 V205 M230 180 V205 M230 180 H372 V205" fill="none" pathLength="1"></path><g aria-label="API gateway" class="node" data-desc="FastAPI request handling, structured validation and role-based access control." data-title="API &amp; identity" role="button" tabindex="0"><rect fill="#18263d" height="47" rx="5" stroke="#60779c" width="168" x="146" y="22"></rect><text fill="#f6f3ec" font-size="12" font-weight="bold" text-anchor="middle" x="230" y="42">API + IDENTITY</text><text fill="#a8b5c9" font-size="10" text-anchor="middle" x="230" y="57">FastAPI / RBAC</text></g><g aria-label="Agent orchestration" class="node active" data-desc="Stateful LangGraph workflows with conditional routing, checkpoints and controlled retries." data-title="Agent orchestration" role="button" tabindex="0"><rect fill="#18263d" height="52" rx="5" stroke="#9dbdff" width="182" x="139" y="104"></rect><text fill="#9dbdff" font-size="13" font-weight="bold" text-anchor="middle" x="230" y="126">AGENT ORCHESTRATOR</text><text fill="#a8b5c9" font-size="10" text-anchor="middle" x="230" y="142">LangGraph / State / HITL</text></g><g aria-label="RAG retrieval" class="node" data-desc="Hybrid search, metadata filtering, reranking and source citations." data-title="Grounded retrieval" role="button" tabindex="0"><rect fill="#18263d" height="48" rx="5" stroke="#60779c" width="124" x="26" y="205"></rect><text fill="#f6f3ec" font-size="12" font-weight="bold" text-anchor="middle" x="88" y="225">RAG</text><text fill="#a8b5c9" font-size="10" text-anchor="middle" x="88" y="240">Hybrid retrieval</text></g><g aria-label="MCP tools" class="node" data-desc="Typed tool contracts, discovery, authorization and auditable tool execution." data-title="MCP tool layer" role="button" tabindex="0"><rect fill="#18263d" height="48" rx="5" stroke="#60779c" width="124" x="168" y="205"></rect><text fill="#f6f3ec" font-size="12" font-weight="bold" text-anchor="middle" x="230" y="225">MCP</text><text fill="#a8b5c9" font-size="10" text-anchor="middle" x="230" y="240">Tool execution</text></g><g aria-label="Model gateway" class="node" data-desc="Provider routing, fallback behavior, token tracking and latency monitoring." data-title="Model gateway" role="button" tabindex="0"><rect fill="#18263d" height="48" rx="5" stroke="#60779c" width="124" x="310" y="205"></rect><text fill="#f6f3ec" font-size="12" font-weight="bold" text-anchor="middle" x="372" y="225">LLM</text><text fill="#a8b5c9" font-size="10" text-anchor="middle" x="372" y="240">Model gateway</text></g><g aria-label="Output validation" class="node" data-desc="Structured responses, output validation, human approvals and auditability." data-title="Controlled output" role="button" tabindex="0"><rect fill="#162b40" height="29" rx="4" stroke="#60779c" width="230" x="115" y="285"></rect><text fill="#9dbdff" font-size="10" text-anchor="middle" x="230" y="303">VALIDATION · EVALUATION · AUDIT</text></g></svg>
+<div aria-live="polite" class="visual-info"><strong id="node-title">Agent orchestration</strong><span id="node-desc">Stateful LangGraph workflows with conditional routing, checkpoints and controlled retries.</span>
+</div>
+<div class="arch-execution">
+
+    <div class="arch-metrics" aria-live="polite">
+
+        <div>
+            <small>STEPS</small>
+            <strong id="arch-progress">0/6</strong>
+        </div>
+
+        <div>
+            <small>RETRIES</small>
+            <strong id="arch-retries">0</strong>
+        </div>
+
+        <div>
+            <small>STATUS</small>
+            <strong id="arch-status">Ready</strong>
+        </div>
+
+    </div>
+
+    <div class="arch-console-label">
+        TERMINAL / EXECUTION LOG
+    </div>
+
+    <pre id="arch-log"
+         class="arch-console"
+         tabindex="0"
+         role="log"
+         aria-live="polite">Ready. Choose a scenario.</pre>
+
+    <div class="arch-actions">
+
+        <button type="button"
+                class="btn"
+                id="arch-reset">
+            Reset
+        </button>
+
+        <button type="button"
+                class="btn"
+                id="arch-reject"
+                hidden>
+            Reject
+        </button>
+
+        <button type="button"
+                class="btn primary"
+                id="arch-next">
+            Execute workflow
+        </button>
+
+    </div>
+
+    <details class="arch-inspector">
+
+        <summary>Inspect sample JSON</summary>
+
+        <pre class="arch-console"
+             id="arch-json"
+             tabindex="0">// No tool request generated yet.</pre>
+
+    </details>
+
+    <p class="arch-disclaimer">
+        Deterministic simulation · Synthetic data · No live API calls
+    </p>
+
+</div>
+<div class="visual-foot"><span>REFERENCE ARCHITECTURE</span><span>SELECT A NODE OR RUN A SCENARIO </span>
+</div>
+</div>
+</div>
+<div class="stats">
+<div class="stat"><b>11<span class="accent">+</span></b><small>YEARS IN TECHNOLOGY</small>
+</div>
+<div class="stat"><b>5</b><small>CLIENT ENGAGEMENTS</small>
+</div>
+<div class="stat"><b>4</b><small>BUSINESS DOMAINS</small>
+</div>
+<div class="stat"><b>3</b><small>CLOUD ECOSYSTEMS</small>
+</div>
+</div>
+</div>
+<div aria-label="Selected technologies" class="marquee">
+<div class="track"><span>LANGGRAPH <i>✳</i></span><span>MODEL CONTEXT PROTOCOL <i>✳</i></span><span>FASTAPI <i>✳</i></span><span>RAG <i>✳</i></span><span>LLM EVALUATION <i>✳</i></span>
+</div>
+</div>
+<div class="wrap">
+<section class="content" id="about">
+<div class="section-label">About</div>
+<h2 class="section-title">Engineering across<br/><span class="accent">the AI lifecycle.</span>
+</h2>
+<div class="about-grid">
+<div>
+<p>I am a senior AI and software engineering professional with over 11 years of experience across healthcare, financial services, public-sector systems and industrial analytics.</p>
+<p>My career progressed from Python application development and data analytics to predictive modeling, cloud data engineering, and enterprise generative and agentic AI. I work across the lifecycle: business discovery, data preparation, model development, orchestration, API integration, evaluation, deployment and production support.</p>
+<p>I combine hands-on engineering with cross-functional delivery, emphasizing maintainability, grounded responses, explainability, security and measurable service reliability.</p>
+</div>
+<div class="focus">
+<article><b>01 — Applied &amp; agentic AI</b><small>LLM applications, multi-agent systems, MCP integrations and enterprise workflow automation.</small>
+</article>
+<article><b>02 — Machine learning &amp; data science</b><small>Risk modeling, fraud detection, feature engineering, model validation and explainability.</small>
+</article>
+<article><b>03 — Software, data &amp; cloud platforms</b><small>Python APIs, distributed pipelines, cloud-native deployment, MLOps and observability.</small>
+</article>
+<article><b>04 — Forward-deployed engineering</b><small>Stakeholder discovery, prototypes, iterative evaluation, integration and operational handoffs.</small>
+</article>
+</div>
+</div>
+<!-- <details class="role-list" style="margin-top:24px">
+<summary>
+<div><strong>Professional role focus</strong><small>View all rotating titles</small>
+</div>
+</summary>
+<div class="detailbody">
+<div class="tags"><span>Senior AI / Agentic AI Engineer</span><span>Senior AI/ML Engineer</span><span>Senior Generative AI Engineer</span><span>Senior Forward Deployed AI Engineer</span><span>Senior Data Scientist</span><span>Senior AI Data Engineer</span><span>Senior Data Engineer</span><span>Senior ML / MLOps Engineer</span><span>Senior Full Stack Python AI Engineer</span><span>Senior Agentic AI Platform Engineer</span><span>Senior Applied AI Engineer</span><span>Senior AI Developer</span><span>Conversational AI / Agent Builder</span><span>Python Developer</span><span>Data Analytics Engineer</span><span>Responsible AI &amp; Governance</span><span>AI Agent Security</span>
+</div>
+</div>
+</details> -->
+</section>
+<section class="content" id="skills">
+<div class="section-label">Expertise</div>
+<h2 class="section-title">Technical capabilities.</h2>
+<p class="section-kicker">A cross-disciplinary engineering stack spanning intelligent applications, data systems and production infrastructure.</p>
+<div class="skill-grid" id="skill-grid">
+<article class="skill"><span class="index">01 / CAPABILITY</span>
+<h3>Agentic AI &amp; orchestration</h3>
+<p>Stateful agents, planning, tool execution, approval and workflow coordination.</p>
+<div class="tags"><span>LangGraph</span><span>LangChain</span><span>MCP</span><span>Google ADK</span><span>CrewAI</span><span>AutoGen</span><span>LlamaIndex</span><span>Human-in-the-loop</span>
+</div>
+</article>
+<article class="skill"><span class="index">02 / CAPABILITY</span>
+<h3>Generative AI &amp; LLM platforms</h3>
+<p>Model integration, prompt engineering, assistant development and structured generation.</p>
+<div class="tags"><span>Vertex AI</span><span>Azure OpenAI</span><span>AWS Bedrock</span><span>Microsoft Copilot Studio</span><span>Claude Code</span><span>Prompt engineering</span>
+</div>
+</article>
+<article class="skill"><span class="index">03 / CAPABILITY</span>
+<h3>Retrieval &amp; knowledge systems</h3>
+<p>Grounded generation through document preparation, retrieval and relevance optimization.</p>
+<div class="tags"><span>RAG</span><span>Embeddings</span><span>Hybrid search</span><span>Semantic search</span><span>Metadata filtering</span><span>Reranking</span><span>Vector search</span><span>Graph embeddings</span><span>pgvector</span><span>Milvus</span>
+</div>
+</article>
+<article class="skill"><span class="index">04 / CAPABILITY</span>
+<h3>Machine learning &amp; data science</h3>
+<p>Predictive modeling, exploratory analysis, feature engineering and explainability.</p>
+<div class="tags"><span>XGBoost</span><span>LightGBM</span><span>Random Forest</span><span>Logistic Regression</span><span>scikit-learn</span><span>TensorFlow</span><span>PyTorch</span><span>SHAP</span>
+</div>
+</article>
+<article class="skill"><span class="index">05 / CAPABILITY</span>
+<h3>NLP &amp; document intelligence</h3>
+<p>Classification, information extraction and structured knowledge preparation.</p>
+<div class="tags"><span>spaCy</span><span>Transformers</span><span>Text classification</span><span>Document processing</span><span>Metadata extraction</span>
+</div>
+</article>
+<article class="skill"><span class="index">06 / CAPABILITY</span>
+<h3>Python &amp; full-stack engineering</h3>
+<p>API development, backend services and user-facing application integration.</p>
+<div class="tags"><span>Python</span><span>SQL</span><span>FastAPI</span><span>Flask</span><span>REST APIs</span><span>Microservices</span><span>React</span><span>TypeScript</span><span>PyTest</span><span>Pydantic</span>
+</div>
+</article>
+<article class="skill"><span class="index">07 / CAPABILITY</span>
+<h3>Data engineering &amp; analytics</h3>
+<p>Distributed data processing, quality checks, transformations and business reporting.</p>
+<div class="tags"><span>PySpark</span><span>Apache Spark</span><span>Pandas</span><span>NumPy</span><span>Databricks</span><span>BigQuery</span><span>Snowflake</span><span>ETL</span><span>Power BI</span>
+</div>
+</article>
+<article class="skill"><span class="index">08 / CAPABILITY</span>
+<h3>Cloud platforms</h3>
+<p>Cloud services for AI applications, data processing, model delivery and operations.</p>
+<div class="tags"><span>Google Cloud</span><span>AWS</span><span>Microsoft Azure</span><span>Vertex AI</span><span>SageMaker</span><span>Azure ML</span><span>Cloud Storage</span><span>Amazon S3</span><span>Azure Data Factory</span>
+</div>
+</article>
+<article class="skill"><span class="index">09 / CAPABILITY</span>
+<h3>MLOps, LLMOps &amp; DevOps</h3>
+<p>Repeatable deployment, experiment management and AI quality evaluation.</p>
+<div class="tags"><span>MLflow</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>GitHub Actions</span><span>Azure DevOps</span><span>DeepEval</span><span>RAGAS</span><span>LangSmith</span>
+</div>
+</article>
+<article class="skill"><span class="index">10 / CAPABILITY</span>
+<h3>Security, governance &amp; observability</h3>
+<p>Controlled AI execution, identity management, monitoring and traceability.</p>
+<div class="tags"><span>RBAC</span><span>JWT</span><span>Entra ID</span><span>AI guardrails</span><span>PHI/PII protection</span><span>OpenTelemetry</span><span>Dynatrace</span><span>SLO/SLI</span><span>Audit logging</span>
+</div>
+</article>
+<article class="skill"><span class="index">11 / CAPABILITY</span>
+<h3>Data storage &amp; integration</h3>
+<p>Structured data access, event-driven integration and enterprise interoperability.</p>
+<div class="tags"><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Redis</span><span>Kafka</span><span>GraphQL</span><span>FHIR</span><span>HL7</span><span>X12 EDI</span>
+</div>
+</article>
+<article class="skill"><span class="index">12 / CAPABILITY</span>
+<h3>Forward-deployed delivery</h3>
+<p>Translate business needs into validated, supportable applications.</p>
+<div class="tags"><span>Technical discovery</span><span>Prototyping</span><span>Stakeholder collaboration</span><span>Evaluation</span><span>Production transition</span><span>Documentation</span>
+</div>
+</article>
+</div>
+</section>
+<section class="content" id="experience">
+<div class="section-label">Experience</div>
+<h2 class="section-title">Experience in practice.</h2>
+<div id="career">
+<details open="">
+<summary>
+<div><strong>UHG – Optum</strong><small>Agentic AI Engineer</small>
+</div>
+<div><small>Oct 2024 – Present</small><small>Healthcare · Enterprise AI engineering</small>
+</div>
+</summary>
+<div class="detailbody">
+<ul>
+<li>Designed LLM-powered workflows supporting claims adjudication, eligibility, prior authorization and clinical knowledge retrieval.</li>
+<li>Implemented multi-agent orchestration, conditional routing, tool integration, state management, response validation and human review.</li>
+<li>Built retrieval pipelines with document ingestion, chunking, embeddings, hybrid search, metadata filters and reranking.</li>
+<li>Integrated agents with enterprise APIs and healthcare systems through Python, FastAPI and MCP; applied access control, audit and PHI/PII safeguards.</li>
+<li>Established evaluation, monitoring and deployment practices covering groundedness, retrieval relevance, latency, reliability and controlled releases.</li>
+</ul>
+<div class="tags"><span>Python</span><span>LangGraph</span><span>LangChain</span><span>MCP</span><span>RAG</span><span>FastAPI</span><span>Docker</span><span>Kubernetes</span><span>OpenTelemetry</span>
+</div>
+</div>
+</details>
+<details>
+<summary>
+<div><strong>BHG Financial</strong><small>Applied AI/ML Engineer</small>
+</div>
+<div><small>Jul 2022 – Sep 2024</small><small>Financial services · Predictive modeling</small>
+</div>
+</summary>
+<div class="detailbody">
+<ul>
+<li>Prepared borrower, loan, transaction and behavioral datasets through SQL, Python and distributed processing.</li>
+<li>Developed credit-risk, fraud and anomaly detection models with supervised and unsupervised techniques.</li>
+<li>Performed feature engineering, cross-validation, hyperparameter tuning and threshold analysis; evaluated ROC-AUC, PR-AUC, precision, recall and F1.</li>
+<li>Applied SHAP and feature importance to interpret model decisions; supported model deployment, monitoring and lifecycle management.</li>
+</ul>
+<div class="tags"><span>Python</span><span>SQL</span><span>PySpark</span><span>XGBoost</span><span>LightGBM</span><span>scikit-learn</span><span>SHAP</span><span>MLflow</span>
+</div>
+</div>
+</details>
+<details>
+<summary>
+<div><strong>LA County</strong><small>Senior Python Software Engineer</small>
+</div>
+<div><small>Apr 2019 – Jun 2022</small><small>Public sector · Software and data platforms</small>
+</div>
+</summary>
+<div class="detailbody">
+<ul>
+<li>Developed Python backend applications and REST APIs supporting internal departmental workflows.</li>
+<li>Built ingestion and transformation pipelines using Python, SQL and PySpark to consolidate data from databases, files and services.</li>
+<li>Implemented data validation, business rules, scheduled processing, automated tests and repeatable deployments.</li>
+</ul>
+<div class="tags"><span>Python</span><span>Flask</span><span>FastAPI</span><span>REST</span><span>SQL</span><span>PySpark</span><span>PyTest</span><span>CI/CD</span>
+</div>
+</div>
+</details>
+<details>
+<summary>
+<div><strong>AVEVA</strong><small>Data Analytics Engineer</small>
+</div>
+<div><small>Sep 2017 – Feb 2019</small><small>Industrial analytics · Data transformation</small>
+</div>
+</summary>
+<div class="detailbody">
+<ul>
+<li>Developed ETL and distributed processing workflows to cleanse, join and aggregate operational datasets.</li>
+<li>Applied data quality checks, statistical analysis and exploratory analytics to identify industrial trends and anomalies.</li>
+<li>Built reporting datasets and Power BI dashboards to monitor performance and operational KPIs.</li>
+</ul>
+<div class="tags"><span>Python</span><span>SQL</span><span>PySpark</span><span>Apache Spark</span><span>Pandas</span><span>NumPy</span><span>Power BI</span>
+</div>
+</div>
+</details>
+<details>
+<summary>
+<div><strong>Medall Diagnostics</strong><small>Python Application Engineer</small>
+</div>
+<div><small>Jun 2015 – Jul 2017</small><small>Healthcare · Application development</small>
+</div>
+</summary>
+<div class="detailbody">
+<ul>
+<li>Developed Python and Flask application components supporting patient, diagnostic and laboratory workflows.</li>
+<li>Integrated internal systems through REST APIs and SQL database operations; implemented data preparation and validation routines.</li>
+<li>Supported unit testing, debugging, logging, defect resolution and application releases.</li>
+</ul>
+<div class="tags"><span>Python</span><span>Flask</span><span>REST APIs</span><span>SQL</span><span>MySQL</span><span>Pandas</span><span>Unit testing</span>
+</div>
+</div>
+</details>
+</div>
+</section>
+<section class="content" id="projects">
+<div class="section-label">Selected work</div>
+<h2 class="section-title">Engineering case studies.</h2>
+<p style="color:var(--muted)">Selected professional use cases across AI, machine learning, data and software engineering. These are summaries of enterprise work, not publicly released client code.</p>
+<div aria-label="Filter case studies" class="project-controls"><button aria-pressed="true" class="filter" data-filter="All" type="button">All</button><button aria-pressed="false" class="filter" data-filter="AI" type="button">Agentic &amp; GenAI</button><button aria-pressed="false" class="filter" data-filter="ML" type="button">ML &amp; data science</button><button aria-pressed="false" class="filter" data-filter="Data" type="button">Data &amp; software</button><button aria-pressed="false" class="filter" data-filter="Platform" type="button">Platform &amp; delivery</button>
+</div>
+<p id="project-filter-status" role="status" class="muted">Showing all 11 projects</p>
+<div class="project-grid" id="project-grid">
+<article class="project" data-category="AI"><span class="index">CASE STUDY / 01</span>
+<h3>Healthcare agent orchestration</h3>
+<div class="domain">Healthcare · Optum</div>
+<p>Build AI-assisted claims, eligibility and authorization workflows that coordinate retrieval, business tools and validation.</p>
+<div class="case-detail"><strong>Engineering approach</strong><br/>Stateful routing, tool invocation and controlled human review.</div>
+<div class="tags"><span>LangGraph</span><span>LangChain</span><span>MCP</span><span>FastAPI</span>
+</div>
+</article>
+<article class="project" data-category="AI"><span class="index">CASE STUDY / 02</span>
+<h3>Enterprise RAG &amp; knowledge retrieval</h3>
+<div class="domain">Healthcare · Optum</div>
+<p>Ground policy and clinical knowledge responses in approved enterprise documents.</p>
+<div class="case-detail"><strong>Engineering approach</strong><br/>Chunking, embeddings, hybrid retrieval, metadata filters and reranking.</div>
+<div class="tags"><span>RAG</span><span>Embeddings</span><span>Semantic search</span><span>Hybrid search</span>
+</div>
+</article>
+<article class="project" data-category="Platform"><span class="index">CASE STUDY / 03</span>
+<h3>LLM evaluation &amp; responsible AI</h3>
+<div class="domain">Healthcare · Optum</div>
+<p>Validate agent and retrieval behavior before and after deployment in a regulated environment.</p>
+<div class="case-detail"><strong>Engineering approach</strong><br/>Groundedness, relevance, response quality, latency, guardrails and auditability.</div>
+<div class="tags"><span>LLM evaluation</span><span>OpenTelemetry</span><span>AI guardrails</span>
+</div>
+</article>
+<article class="project" data-category="AI"><span class="index">CASE STUDY / 04</span>
+<h3>Enterprise AI application integration</h3>
+<div class="domain">Healthcare · Optum</div>
+<p>Expose AI workflows through Python APIs and integrate with existing enterprise systems.</p>
+<div class="case-detail"><strong>Engineering approach</strong><br/>Reusable microservices, tool contracts, access control and structured validation.</div>
+<div class="tags"><span>Python</span><span>FastAPI</span><span>REST</span><span>MCP</span>
+</div>
+</article>
+<article class="project" data-category="ML"><span class="index">CASE STUDY / 05</span>
+<h3>Credit risk &amp; lending models</h3>
+<div class="domain">Financial services · BHG Financial</div>
+<p>Develop predictive models from borrower and financial data for risk assessment and decision support.</p>
+<div class="case-detail"><strong>Engineering approach</strong><br/>Feature engineering, cross-validation, threshold analysis and SHAP explainability.</div>
+<div class="tags"><span>XGBoost</span><span>LightGBM</span><span>scikit-learn</span><span>SHAP</span>
+</div>
+</article>
+<article class="project" data-category="ML"><span class="index">CASE STUDY / 06</span>
+<h3>Fraud &amp; anomaly detection</h3>
+<div class="domain">Financial services · BHG Financial</div>
+<p>Identify unusual loan application and transaction patterns for financial risk workflows.</p>
+<div class="case-detail"><strong>Engineering approach</strong><br/>Supervised and unsupervised modeling with precision/recall and false-positive analysis.</div>
+<div class="tags"><span>Python</span><span>scikit-learn</span><span>Feature engineering</span>
+</div>
+</article>
+<article class="project" data-category="Platform"><span class="index">CASE STUDY / 07</span>
+<h3>Model lifecycle &amp; deployment</h3>
+<div class="domain">Financial services · BHG Financial</div>
+<p>Support reliable model training, evaluation, deployment and ongoing monitoring.</p>
+<div class="case-detail"><strong>Engineering approach</strong><br/>Experiment tracking, model versioning, containerized services and CI/CD.</div>
+<div class="tags"><span>MLflow</span><span>Docker</span><span>Kubernetes</span><span>Model evaluation</span>
+</div>
+</article>
+<article class="project" data-category="Data"><span class="index">CASE STUDY / 08</span>
+<h3>Public-sector data &amp; APIs</h3>
+<div class="domain">Public sector · LA County</div>
+<p>Connect departmental applications and automate preparation of operational datasets.</p>
+<div class="case-detail"><strong>Engineering approach</strong><br/>Reusable REST interfaces, SQL transformations, PySpark pipelines and data quality controls.</div>
+<div class="tags"><span>Python</span><span>SQL</span><span>PySpark</span><span>REST APIs</span>
+</div>
+</article>
+<article class="project" data-category="Data"><span class="index">CASE STUDY / 09</span>
+<h3>Industrial analytics &amp; reporting</h3>
+<div class="domain">Industrial · AVEVA</div>
+<p>Prepare engineering and operational data for trend analysis and reporting.</p>
+<div class="case-detail"><strong>Engineering approach</strong><br/>Distributed transformations, validation, statistical analysis and KPI dashboards.</div>
+<div class="tags"><span>Spark</span><span>SQL</span><span>Power BI</span><span>Pandas</span>
+</div>
+</article>
+<article class="project" data-category="Data"><span class="index">CASE STUDY / 10</span>
+<h3>Diagnostic application services</h3>
+<div class="domain">Healthcare · Medall Diagnostics</div>
+<p>Support healthcare application workflows and structured exchange of laboratory and diagnostic records.</p>
+<div class="case-detail"><strong>Engineering approach</strong><br/>Flask services, database integration, input validation and unit testing.</div>
+<div class="tags"><span>Python</span><span>Flask</span><span>MySQL</span><span>REST</span>
+</div>
+</article>
+<article class="project" data-category="Platform"><span class="index">CASE STUDY / 11</span>
+<h3>AI prototype to production</h3>
+<div class="domain">Healthcare · Optum</div>
+<p>Translate stakeholder requirements into validated AI prototypes and production-ready integrations.</p>
+<div class="case-detail"><strong>Engineering approach</strong><br/>Technical discovery, iterative testing, deployment controls, documentation and operational handoff.</div>
+<div class="tags"><span>Forward-deployed engineering</span><span>Python</span><span>Evaluation</span><span>CI/CD</span>
+</div>
+</article>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div>
+<div class="section-label">Contact</div>
+<h2 class="section-title">Let’s discuss<br><span class="accent">what’s next.</span>
+</h2>
 <p>Available for conversations about enterprise AI, machine learning, data platforms and Python engineering.</p>
-<div class="direct-contact"><a class="btn primary" href="mailto:jaykotamsetti3005@gmail.com?subject=Portfolio%20inquiry">Send an email ↗</a><a class="btn" href="https://www.linkedin.com/in/jaykotamsetti/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a></div>
+<div class="direct-contact"><a class="btn primary" href="mailto:jaykotamsetti3005@gmail.com?subject=Portfolio%20inquiry">Send an email ↗</a><a class="btn" href="tel:+18323055430">Call me ↗</a><a class="btn" href="https://www.linkedin.com/in/jaykotamsetti/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a>
+</div>
 <p class="contact-address">jaykotamsetti3005@gmail.com</p>
+<p class="contact-address">+18323055430</p>
+
 </div>
 <div class="contact-panel message-panel">
 <small>DIRECT MESSAGE</small>
 <h3>Send a message</h3>
 <p class="message-intro">Tell me about your opportunity or project.</p>
-<!-- Replace YOUR_FORM_ID with the ID from your Formspree dashboard. -->
+<!-- Public submission endpoint; never add private credentials. -->
 <form id="portfolio-message" action="https://formspree.io/f/moedzqek" method="POST">
 <div class="message-grid">
 <label for="sender-name">Your name <span aria-hidden="true">*</span><input id="sender-name" name="name" type="text" autocomplete="name" maxlength="120" required placeholder="John Smith"></label>
@@ -63,110 +488,41 @@ h1{font-size:clamp(50px,6.3vw,93px);letter-spacing:-.065em;margin:24px 0;line-he
 </div>
 <label for="sender-subject">Subject <span aria-hidden="true">*</span><input id="sender-subject" name="subject" type="text" maxlength="160" required placeholder="AI engineering opportunity"></label>
 <label for="sender-message">Message <span aria-hidden="true">*</span><textarea id="sender-message" name="message" rows="5" minlength="20" maxlength="4000" required placeholder="Tell me about the role or project..."></textarea></label>
-<p class="form-note">Your details will be sent via Formspree for responding to your inquiry. Do not include sensitive information.</p>
+<p class="form-note">Your information will only be used to respond to your inquiry. Please avoid sharing sensitive or confidential information.</p>
 <button class="btn primary send-button" type="submit" disabled>Send message <span aria-hidden="true">↗</span></button>
-<p class="form-status" id="message-status" role="status" aria-live="polite">The message form is not connected yet. Please use the direct email link.</p>
-<noscript><p class="form-note">JavaScript is required for this message form. Please use the direct email link.</p></noscript>
+<p class="form-status" id="message-status" role="status" aria-live="polite">Preparing contact form…</p>
+<noscript>
+<p class="form-note">JavaScript is required for this message form. Please use the direct email link.</p></noscript>
 </form>
 </div>
-</section></div></main><footer><div class="wrap foot"><span>© 2026 Jaya Sai Kotamsetti</span><a href="#home">BACK TO TOP ↑</a></div></footer><script>const nodes=document.querySelectorAll('.node');function select(n){nodes.forEach(x=>x.classList.remove('active'));n.classList.add('active');document.querySelector('#node-title').textContent=n.dataset.title;document.querySelector('#node-desc').textContent=n.dataset.desc}nodes.forEach(n=>{n.addEventListener('click',()=>select(n));n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(n)}})});const menu=document.querySelector('.menu'),nav=document.querySelector('nav');menu.onclick=()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))};nav.querySelectorAll('a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')});
-// Progressive enhancement: one-shot entrance motion, never a scroll hijack.
-const motion = matchMedia('(prefers-reduced-motion: reduce)');
-const easing = 'cubic-bezier(.22,1,.36,1)';
-const activeAnimations = new Set();
-function animate(el,frames,options){
-  if(motion.matches || !el.animate) return;
-  const a=el.animate(frames,{easing,...options});activeAnimations.add(a);
-  a.finished.then(()=>activeAnimations.delete(a),()=>activeAnimations.delete(a));return a;
-}
-function reveal(el,delay=0){
-  animate(el,[{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'translateY(0)'}],{duration:620,delay,fill:'backwards'});
-}
-const heroParts=[...document.querySelectorAll('.hero > div:first-child > *'),document.querySelector('.visual'),document.querySelector('.stats')];
-heroParts.forEach((el,i)=>reveal(el,Math.min(i*65,300)));
-const visual=document.querySelector('.visual');if(!motion.matches)visual.classList.add('motion-ready');
-if('IntersectionObserver' in window){
-  const targets=document.querySelectorAll('.content .section-label,.content .section-title,.about-grid > div:first-child,.focus article,.skill,#career details,.project,.contact > *');
-  const observer=new IntersectionObserver(entries=>{
-    const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top);
-    visible.forEach((entry,i)=>{observer.unobserve(entry.target);reveal(entry.target,Math.min(i*45,180));});
-  },{threshold:.10,rootMargin:'0px 0px -25px 0px'});
-  targets.forEach(el=>observer.observe(el));
-}
-const links=[...nav.querySelectorAll('a')];
-const sections=links.map(link=>({link,section:document.querySelector(link.getAttribute('href'))}));
-let ticking=false;
-function updateScroll(){
-  const max=document.documentElement.scrollHeight-innerHeight;
-  document.querySelector('#progress').style.transform=`scaleX(${max>0?Math.min(1,Math.max(0,scrollY/max)):0})`;
-  let current=sections[0];
-  for(const item of sections){if(item.section.getBoundingClientRect().top<=Math.min(180,innerHeight*.30))current=item;}
-  if(max>0 && scrollY>=max-4)current=sections.at(-1);
-  sections.forEach(({link})=>{if(link===current.link)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');});
-  ticking=false;
-}
-window.addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(updateScroll)}},{passive:true});
-window.addEventListener('resize',updateScroll);updateScroll();
-nodes.forEach(n=>{n.setAttribute('aria-pressed',String(n.classList.contains('active')));});
-function nodeMotion(){
-  nodes.forEach(n=>n.setAttribute('aria-pressed',String(n.classList.contains('active'))));
-  animate(document.querySelector('.visual-info'),[{opacity:.68},{opacity:1}],{duration:230});
-}
-nodes.forEach(n=>{n.addEventListener('click',nodeMotion);n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')nodeMotion();});});
-document.querySelectorAll('#career details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)animate(d.querySelector('.detailbody'),[{opacity:0,transform:'translateY(-4px)'},{opacity:1,transform:'translateY(0)'}],{duration:260});}));
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.focus();}});
-motion.addEventListener('change',()=>{if(motion.matches){activeAnimations.forEach(a=>a.cancel());visual.classList.remove('motion-ready');}});
-
-const roleTitles = ["Senior AI / Agentic AI Engineer", "Senior AI/ML Engineer", "Senior Generative AI Engineer", "Senior Forward Deployed AI Engineer", "Senior Data Scientist", "Senior AI Data Engineer", "Senior Data Engineer", "Senior ML / MLOps Engineer", "Senior Full Stack Python AI Engineer", "Senior Agentic AI Platform Engineer", "Senior Applied AI Engineer", "Senior AI Developer", "Conversational AI / Agent Builder", "Python Developer", "Data Analytics Engineer", "Responsible AI & Governance", "AI Agent Security"];
-const roleText = document.querySelector('#role-text');
-const roleButton = document.querySelector('.role-toggle');
-let roleIndex=0, roleTimer, paused=false;
-function setPause(value){
- paused=value; clearTimeout(roleTimer);
- roleButton.textContent=paused?'▶':'Ⅱ';
- roleButton.setAttribute('aria-pressed', String(paused));
- roleButton.setAttribute('aria-label',paused?'Resume rotating job titles':'Pause rotating job titles');
- roleButton.title=paused?'Resume rotating titles':'Pause rotating titles';
- if(!paused && !motion.matches){roleText.textContent=roleTitles[roleIndex];roleTimer=setTimeout(nextRole,2600);}
-}
-function nextRole(){
- if(paused||motion.matches||document.hidden)return;
- roleIndex=(roleIndex+1)%roleTitles.length;
- const text=roleTitles[roleIndex];let i=0;
- roleText.textContent='';
- function type(){if(paused||motion.matches||document.hidden)return;roleText.textContent=text.slice(0,++i);roleTimer=setTimeout(i<text.length?type:nextRole,i<text.length?40:2600);}
- type();
-}
-roleButton.addEventListener('click',()=>{if(!motion.matches)setPause(!paused)});
-function syncMotion(){clearTimeout(roleTimer);roleButton.hidden=motion.matches;roleText.textContent=roleTitles[roleIndex];if(!motion.matches&&!paused&&!document.hidden)roleTimer=setTimeout(nextRole,2600);}
-motion.addEventListener('change',syncMotion);
-document.addEventListener('visibilitychange',syncMotion);syncMotion();
-const filters=[...document.querySelectorAll('.filter')];
-filters.forEach(button=>button.addEventListener('click',()=>{
- filters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
- document.querySelectorAll('.project').forEach(card=>{card.hidden=button.dataset.filter!=='All'&&card.dataset.category!==button.dataset.filter;});
- updateScroll();
-}));
-
-// Formspree public endpoint only. Never add an API key or password here.
-(()=>{
- const form=document.querySelector('#portfolio-message');
- const submit=form.querySelector('button[type="submit"]');
- const status=document.querySelector('#message-status');
- const configured=/^https:\/\/formspree\.io\/f\/[a-z0-9]+$/i.test(form.getAttribute('action'));
- function show(message,state=''){status.textContent=message;status.dataset.state=state;}
- if(configured){submit.disabled=false;show('');}
- form.addEventListener('submit',async(event)=>{
-  event.preventDefault();
-  if(!configured){show('The message form is not connected yet. Please use the direct email link.','error');return;}
-  if(submit.disabled)return;
-  submit.disabled=true;show('Sending your message…');
-  try{
-   const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
-   if(response.ok){form.reset();show('Thank you! Your message was submitted successfully.','success');}
-   else{show('Your message could not be submitted. Please try again or use the direct email link.','error');}
-  }catch(error){show('Unable to reach the message service. Please try again or email me directly.','error');}
-  finally{submit.disabled=false;}
- });
-})();
-</script></body></html>
+</section>
+</div>
+</main>
+<dialog id="command-dialog" aria-labelledby="command-title">
+<div class="command-head">
+<h2 id="command-title">Command palette</h2><button class="btn" id="command-close" type="button" aria-label="Close command palette">Esc</button>
+</div><label for="command-search">Search sections, labs and links</label><input id="command-search" autocomplete="off" placeholder="Type a command…">
+<div id="command-results">
+</div>
+<p class="muted">↑ ↓ Navigate · Enter Select · Esc Close</p>
+</dialog>
+<footer>
+<div class="wrap foot"><span>© Jaya Sai Kotamsetti</span><a href="#home">BACK TO TOP ↑</a>
+</div>
+</footer>
+<script defer src="assets/js/animations.js">
+</script>
+<script defer src="assets/js/main.js">
+</script>
+<script defer src="assets/js/architecture.js">
+</script>
+<script defer src="assets/js/terminal.js">
+</script>
+<script defer src="assets/js/contact.js">
+</script>
+<script defer src="assets/js/demos.js">
+</script>
+<script defer src="assets/js/command-palette.js">
+</script>
+</body>
+</html>
